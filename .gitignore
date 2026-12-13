@@ -1,0 +1,8 @@
+node_modules/
+dist/
+app/node_modules/
+app/dist/
+chain/geth/
+chain/wallet.json
+chain/password.txt
+*.log

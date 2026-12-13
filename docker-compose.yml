@@ -1,0 +1,41 @@
+services:
+  deep-node-init:
+    image: ethereum/client-go:v1.10.26
+    container_name: deep-node-init
+    volumes:
+      - ./chain:/chain
+      - ./chain/geth:/root/.ethereum
+    entrypoint: ["geth"]
+    command:
+      - init
+      - --datadir=/root/.ethereum
+      - /chain/genesis.json
+
+  deep-node:
+    image: ethereum/client-go:v1.10.26
+    container_name: deep-node
+    restart: unless-stopped
+    depends_on:
+      deep-node-init:
+        condition: service_completed_successfully
+    ports:
+      - "8545:8545"
+      - "30303:30303"
+      - "30303:30303/udp"
+    volumes:
+      - ./chain:/chain
+      - ./chain/geth:/root/.ethereum
+    command:
+      - --datadir=/root/.ethereum
+      - --networkid=69420
+      - --http
+      - --http.addr=0.0.0.0
+      - --http.port=8545
+      - --http.api=eth,net,web3,personal
+      - --http.corsdomain=*
+      - --http.vhosts=*
+      - --nodiscover
+      - --mine
+      - --unlock=0
+      - --password=/chain/password.txt
+      - --allow-insecure-unlock

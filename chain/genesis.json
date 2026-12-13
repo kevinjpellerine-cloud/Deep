@@ -1,0 +1,24 @@
+{
+  "config": {
+    "chainId": 69420,
+    "homesteadBlock": 0,
+    "eip150Block": 0,
+    "eip155Block": 0,
+    "eip158Block": 0,
+    "byzantiumBlock": 0,
+    "constantinopleBlock": 0,
+    "petersburgBlock": 0,
+    "istanbulBlock": 0,
+    "berlinBlock": 0,
+    "londonBlock": 0,
+    "ethash": {}
+  },
+  "difficulty": "0x1",
+  "gasLimit": "0x1C9C380",
+  "extraData": "0x",
+  "alloc": {
+    "6abf959f14ade958d7d8f93b1fab30c90ed7a88e": {
+      "balance": "0xc9f2c9cd04674edea40000000"
+    }
+  }
+}

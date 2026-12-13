@@ -1,0 +1,14 @@
+{
+  "name": "deep-network",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "genesis": "node scripts/create-genesis.mjs",
+    "chain": "bash scripts/run-chain.sh",
+    "health": "node scripts/health.mjs",
+    "wallet": "node scripts/wallet.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0"
+  }
+}
