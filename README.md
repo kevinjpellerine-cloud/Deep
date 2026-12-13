@@ -38,3 +38,15 @@ F-Droid and direct APK releases from GitHub.
 
 Distribution is limited to F-Droid and GitHub. F-Droid and GitHub builds
 require a public HTTPS RPC and app URL.
+
+## GitHub Releases
+
+Push a version tag to publish a release:
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+The release workflow publishes the built wallet archive, genesis file, and
+SHA-256 checksums under **Releases**.
