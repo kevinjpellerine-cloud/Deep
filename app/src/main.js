@@ -12,6 +12,29 @@ app.innerHTML = `
       </div>
     </header>
 
+    <section class="card download-card">
+      <div>
+        <p class="label">Deep Wallet app</p>
+        <h3>Download the latest release</h3>
+        <p class="download-copy">Get the packaged wallet app for Android or desktop.</p>
+      </div>
+      <a
+        class="download-button"
+        href="https://github.com/kevinjpellerine-cloud/Deep/releases/latest/download/deep-wallet.zip"
+        download
+      >
+        Download .zip
+      </a>
+      <a
+        class="releases-link"
+        href="https://github.com/kevinjpellerine-cloud/Deep/releases"
+        target="_blank"
+        rel="noreferrer"
+      >
+        View all releases
+      </a>
+    </section>
+
     <section class="card">
       <label for="rpc">RPC URL</label>
       <input id="rpc" value="http://127.0.0.1:8545" />

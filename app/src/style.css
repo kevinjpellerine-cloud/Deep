@@ -60,6 +60,37 @@ h2 { margin: 8px 0 14px; font-size: 38px; }
   background: linear-gradient(135deg, rgba(32, 124, 192, 0.38), rgba(87, 77, 172, 0.28));
 }
 
+.download-card h3 {
+  margin: 6px 0 8px;
+  font-size: 20px;
+}
+
+.download-copy {
+  color: #91a9c3;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.download-button {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #38a7ff, #7668ff);
+  color: white;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.releases-link {
+  display: block;
+  color: #91d9eb;
+  margin-top: 14px;
+  text-align: center;
+  text-decoration: none;
+}
+
 label {
   display: block;
   margin: 14px 0 7px;
