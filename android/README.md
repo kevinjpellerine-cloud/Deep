@@ -1,16 +1,15 @@
-# Android and Google Play
+# Android and F-Droid
 
-The wallet PWA is in `../app`. Publish it behind an HTTPS domain, then wrap it
-with Android Trusted Web Activity (TWA).
+The wallet PWA is in `../app`. Android distribution is limited to F-Droid and
+direct GitHub APK releases.
 
-## Requirements
+## F-Droid release path
 
-- Google Play developer account
-- Android Studio
-- A public HTTPS RPC endpoint for DEEP
-- The app's SHA-256 certificate fingerprint in `assetlinks.json`
-- A Digital Asset Links relationship between the app and HTTPS domain
+- Host the PWA on a public HTTPS domain.
+- Create an Android wrapper that points to the HTTPS PWA.
+- Keep all build files and dependencies in source.
+- Submit the app to F-Droid through its metadata process.
+- Publish signed APK artifacts in GitHub Releases as an additional distribution
+  channel.
 
-Google Play does not accept the wallet as a blockchain network by itself.
-The Android package must point to the hosted PWA and be signed with your
-release key.
+This project is source-only for F-Droid and GitHub distribution.

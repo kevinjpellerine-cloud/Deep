@@ -31,8 +31,10 @@ npm run dev
 Open `http://localhost:5173` and enter the RPC URL
 `http://localhost:8545`.
 
-## Android
+## Android / F-Droid
 
-The app is a Progressive Web App and can be wrapped for Google Play with
-Android Trusted Web Activity (TWA). A public HTTPS RPC and app URL are required
-for a Play Store release.
+The app is a Progressive Web App intended for Android distribution through
+F-Droid and direct APK releases from GitHub.
+
+Distribution is limited to F-Droid and GitHub. F-Droid and GitHub builds
+require a public HTTPS RPC and app URL.
