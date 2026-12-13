@@ -1,11 +1,11 @@
 # Deep Network
 
 Deep is an EVM-compatible public blockchain network with chain ID `69420`.
-The native currency is `DEEP`, and one DEEP is `10^18` wei.
+The native currency is `DEEP`, and one DEEP equals one wei (zero decimal places).
 
-The genesis wallet is funded with `1,000,000,000,000 DEEP` (one trillion DEEP).
-Its private key is derived from the seed text `deep123` for demonstration and
-testing. Replace this key before any real public deployment.
+The genesis wallet is funded with `1,000,000,000,000 DEEP`. Its private key is
+derived from the public seed text `deep123`. This is a demo account only; never
+use it for real funds or deploy this genesis as a production network.
 
 ## Start the blockchain
 
@@ -19,6 +19,9 @@ npm run health
 ```
 
 The RPC endpoint will be available at `http://localhost:8545`.
+If this checkout already has chain data from an earlier genesis, stop the node
+and back up or remove `chain/geth` before starting again; changing genesis does
+not update an already initialized chain.
 
 ## Run the wallet app
 
@@ -28,16 +31,25 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173` and enter the RPC URL
-`http://localhost:8545`.
+Open `http://localhost:5173`; the wallet connects to `http://localhost:8545` by
+default. Connect the wallet to see the genesis account's DEEP balance.
 
-## Android / F-Droid
+## MetaMask
 
-The app is a Progressive Web App intended for Android distribution through
-F-Droid and direct APK releases from GitHub.
+Use the wallet's **Add DEEP network to MetaMask** button while MetaMask is
+available in the browser. Then use **Copy demo account import key** and import
+that key in MetaMask to view the funded account. The key is publicly derivable
+from `deep123`; never use it for real funds.
 
-Distribution is limited to F-Droid and GitHub. F-Droid and GitHub builds
-require a public HTTPS RPC and app URL.
+## GitHub Pages
+
+GitHub Pages can host the static wallet UI, but it does not run the blockchain
+or provide an RPC endpoint. The wallet defaults to `http://localhost:8545`,
+which only works when a DEEP node is running on the same device. For a public
+wallet, enter a separately hosted RPC URL that serves chain ID `69420`.
+
+The DEEP account in this project is a demo account derived from the public seed
+`deep123`; do not use it for real funds.
 
 ## GitHub Releases
 

@@ -5,8 +5,7 @@ const seed = "deep123";
 const privateKey = ethers.keccak256(ethers.toUtf8Bytes(seed));
 const wallet = new ethers.Wallet(privateKey);
 const trillion = 10n ** 12n;
-const weiPerDeep = 10n ** 18n;
-const balance = trillion * weiPerDeep;
+const balance = trillion;
 
 const genesis = {
   config: {
